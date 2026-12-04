@@ -1,28 +1,67 @@
-<div align="center">  <img src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0:101820,100:173B4D&text=Dhruv%20Teli&fontColor=F4F7FA&fontSize=46&fontAlignY=42&desc=IT%20Student%20%C2%B7%20Web%20Developer&descSize=16&descColor=B8C8D2&descAlignY=66" width="100%" alt="Dhruv Teli" />  <p>
-    <a href="https://github.com/Dhruv6019">
-      <img src="https://img.shields.io/badge/GitHub-Dhruv6019-161B22?style=flat&logo=github&logoColor=white" alt="GitHub profile" />
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&height=148&color=161512&text=DHRUV%20TELI&fontColor=F2EFE6&fontSize=42&fontAlignY=43&desc=AI/ML%20%26%20FULL-STACK%20ENGINEER%20%C2%B7%20AHMEDABAD&descSize=13&descAlignY=68" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&height=148&color=0F0E0B&text=DHRUV%20TELI&fontColor=F2EFE6&fontSize=42&fontAlignY=43&desc=AI/ML%20%26%20FULL-STACK%20ENGINEER%20%C2%B7%20AHMEDABAD&descSize=13&descAlignY=68" width="100%" alt="Dhruv Teli — AI/ML & Full-Stack Engineer" />
+  </picture>
+  <p>
+    <a href="https://portfolio-swart-eta-26.vercel.app">
+      <img src="https://img.shields.io/badge/Portfolio-Live_Site-E8432D?style=flat-square&labelColor=0F0E0B" alt="Portfolio" />
     </a>
-    <img src="https://img.shields.io/badge/Focus-Web%20Development-173B4D?style=flat" alt="Focus: Web Development" />
-  </p></div>About
-I'm Dhruv, an IT student interested in web development and thoughtful digital experiences. I enjoy exploring modern tools, building responsive interfaces, and turning ideas into practical projects.
+    <a href="https://www.linkedin.com/in/dhruvteli6019/">
+      <img src="https://img.shields.io/badge/LinkedIn-dhruvteli6019-1C1B18?style=flat-square&logo=linkedin&logoColor=F2EFE6&labelColor=0F0E0B" alt="LinkedIn" />
+    </a>
+    <a href="mailto:dhruvteli6019@gmail.com">
+      <img src="https://img.shields.io/badge/Email-dhruvteli6019%40gmail.com-1C1B18?style=flat-square&logo=gmail&logoColor=F2EFE6&labelColor=0F0E0B" alt="Email" />
+    </a>
+    <img src="https://img.shields.io/badge/B.Tech-CSE_(AI_%26_ML)-1C1B18?style=flat-square&labelColor=0F0E0B" alt="B.Tech CSE (AI & ML)" />
+  </p>
+</div>
 
-I'm always learning, experimenting, and improving one project at a time.
-What I’m focusing on
-- Creating clean, responsive web interfaces
-- Improving my frontend and UI/UX skills
-- Building practical projects and learning new tools
-Tools & technologies
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,git,github,vscode&theme=dark" alt="HTML, CSS, JavaScript, React, Tailwind CSS, Vite, Git, GitHub and VS Code" />
-</p>GitHub at a glance
+---
+
+### `01` About
+
+Diploma-to-degree AI/ML student at Adani University (after LJIET Diploma in IT) building intelligent applications, full-stack web platforms, and practical software products. Focused on the intersection of engineering precision and restrained product design.
+
+- **Current focus** — Multi-tenant full-stack architectures, RAG pipelines, and applied computer vision
+- **Experience** — Web Development Intern at Zidio Development · React JS Trainee at Elsner Technologies (ELDI)
+
+---
+
+### `02` Selected work
+
+| No. | Project | Summary | Stack |
+| :--- | :--- | :--- | :--- |
+| `01` | **[Project LOOP](https://github.com/Dhruv6019/Project-LOOP-T5)** | Multi-tenant Voice-of-Customer analytics platform with NLP sentiment scoring and grounded RAG copilot | `Next.js` `TypeScript` `PostgreSQL` `Prisma` |
+| `02` | **[Carvo](https://github.com/Dhruv6019/Carvo)** | 3D car customization platform, parts marketplace, and role-based service dashboards | `React` `TypeScript` `Three.js` `MySQL` |
+| `03` | **[BrivaMart](https://github.com/Dhruv6019/BrivaMart)** | E-commerce platform with 6-digit OTP verification, AES encryption, and real-time audit logs | `React` `TypeScript` `Tailwind` `Supabase` |
+| `04` | **[BrickByBrick](https://github.com/Dhruv6019/BrickByBrick)** | Real estate management and property listing platform | `PHP` `MySQL` `JavaScript` |
+| `05` | **[Portfolio](https://github.com/Dhruv6019/Portfolio)** | Editorial Swiss-grid developer portfolio with custom transitions and project case studies | `React` `TypeScript` `GSAP` `Tailwind` |
+
+---
+
+### `03` Stack & disciplines
+
+| Discipline | Tools |
+| :--- | :--- |
+| **Languages** | `TypeScript` `JavaScript` `Python` `PHP` `C` `SQL` |
+| **Frontend & UI** | `React` `Next.js` `Vite` `Tailwind CSS` `GSAP` `shadcn/ui` |
+| **Backend & Data** | `Node.js` `Express` `FastAPI` `PostgreSQL` `MySQL` `Prisma` `Supabase` |
+| **AI / ML & Vision** | `TensorFlow` `PyTorch` `OpenCV` `RAG Pipelines` `Vector Embeddings` |
+
+---
+
+### `04` Activity
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dhruv6019&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dhruv6019&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
-</div><div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Dhruv6019&hide_border=true&background=00000000&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="70%" alt="GitHub contribution streak" />
-</div>Activity
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Dhruv6019&hide_border=true&background=00000000&ring=E8432D&fire=E8432D&currStreakLabel=E8432D&currStreakNum=F2EFE6&sideNums=F2EFE6&sideLabels=9A958C&dates=9A958C" />
+    <img src="https://streak-stats.demolab.com?user=Dhruv6019&hide_border=true&background=00000000&ring=E8432D&fire=E8432D&currStreakLabel=E8432D&currStreakNum=0F0E0B&sideNums=0F0E0B&sideLabels=6B6860&dates=6B6860" alt="GitHub contribution streak" />
+  </picture>
+</div>
+
+---
+
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Dhruv6019&bg_color=00000000&color=8B949E&line=58A6FF&point=58A6FF&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
-</div><div align="center">
-  <sub>Thanks for stopping by. Feel free to explore my repositories.</sub>
+  <sub>Ahmedabad, India · <a href="https://portfolio-swart-eta-26.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/dhruvteli6019/">LinkedIn</a> · <a href="mailto:dhruvteli6019@gmail.com">dhruvteli6019@gmail.com</a></sub>
 </div>
